@@ -4,7 +4,8 @@ Convert Source Filmmaker and other Source 1 models into editable Blender files, 
 
 Drop in an MDL, VPK, ZIP, 7Z, QC, SMD or DMX file and get a `.blend`. Source Bridge runs the decompiler, texture converter and importer for you, fixes the parts that usually need hand work, then reopens the result in Blender to check it.
 
-[![Watch the 36-second Source Bridge trailer](docs/images/trailer.jpg)](https://github.com/hellopppp/SourceBridge/releases/download/v0.0.1/SourceBridge-trailer.mp4)
+https://github.com/user-attachments/assets/0a3e0c8f-6a2e-48fc-add7-23fbf424b79b
+
 
 *Watch the 36-second trailer (MP4, 15 MB, with sound). Demo character and animations by [Quaternius](https://quaternius.com), CC0.*
 
