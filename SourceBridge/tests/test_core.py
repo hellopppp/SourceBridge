@@ -26,7 +26,8 @@ class CoreTests(unittest.TestCase):
     def setUp(self):
         self.work = tempfile.TemporaryDirectory(prefix="BridgeTests-")
         self.addCleanup(self.work.cleanup)
-        self.root = Path(self.work.name)
+        # Hosted runners can report an 8.3 short temp path. The code under test resolves it.
+        self.root = Path(self.work.name).resolve()
 
     def test_qc_vta(self):
         qc = tiny_model(self.root / "folder with spaces")
