@@ -1,0 +1,38 @@
+# Build output
+/Source Bridge.exe
+/SourceBridge/CrowbarHost.exe
+/build/
+/dist/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Third-party tools placed here by the user. Never commit or redistribute them.
+/Crowbar.exe
+/blender_source_tools*.zip
+/vtfedit/
+/vtfedit*.zip
+
+# Conversions and game content
+/Blender Exports/
+*.blend
+*.blend1
+*.mdl
+*.vvd
+*.vtx
+*.phy
+*.ani
+*.vpk
+*.vtf
+*.vmt
+*.smd
+*.vta
+*.dmx
+*.qc
+*.qci
+
+# Local
+.vs/
+.vscode/
+.idea/
+.claude/settings.local.json
